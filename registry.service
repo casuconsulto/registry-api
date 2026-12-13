@@ -1,0 +1,17 @@
+[Unit]
+Description=registry api (site-wide project registry for casuconsulto.click)
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/registry
+Environment=REGISTRY_PORT=8017
+Environment=REGISTRY_DB=/home/ubuntu/registry/data/registry.db
+Environment=REGISTRY_DEPLOY_TOKEN_FILE=/home/ubuntu/registry/.deploy-token
+EnvironmentFile=/home/ubuntu/registry/.env
+ExecStart=/usr/bin/python3 /home/ubuntu/registry/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

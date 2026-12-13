@@ -1,0 +1,18 @@
+[Unit]
+Description=registry api preview instance (separate db, port 8018)
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/registry-preview
+Environment=REGISTRY_PORT=8018
+Environment=REGISTRY_BASE=/registry-preview
+Environment=REGISTRY_DB=/home/ubuntu/registry-preview/data/registry.db
+Environment=REGISTRY_DEPLOY_TOKEN_FILE=/home/ubuntu/registry-preview/.deploy-token
+EnvironmentFile=/home/ubuntu/registry-preview/.env
+ExecStart=/usr/bin/python3 /home/ubuntu/registry-preview/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
