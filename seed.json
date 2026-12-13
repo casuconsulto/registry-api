@@ -1,0 +1,1139 @@
+{
+  "_meta": {
+    "source": "projects-hub/index.html HUB_DATA, extracted verbatim",
+    "extracted": "2026-12-11",
+    "note": "seed for the programmatic hub registry; see PROGRAMMATIC.md. brought current dec 13 2026: live-surface cards added, github override table seeded from the dec 11 hand rows."
+  },
+  "updated": "Dec 13, 2026",
+  "stats": [
+    {
+      "value": "__PROJECTS__",
+      "label": "projects and works in progress collected here"
+    },
+    {
+      "value": "252",
+      "label": "lyrics catalogued in the database"
+    },
+    {
+      "value": "193",
+      "label": "tracks in the music collection being preserved"
+    },
+    {
+      "value": "$0",
+      "label": "spent on hosting — this site runs on a free plan"
+    }
+  ],
+  "categories": [
+    {
+      "id": "systems",
+      "label": "Systems"
+    },
+    {
+      "id": "music",
+      "label": "Music"
+    },
+    {
+      "id": "games",
+      "label": "Games"
+    },
+    {
+      "id": "builds",
+      "label": "Builds"
+    },
+    {
+      "id": "service",
+      "label": "Service"
+    },
+    {
+      "id": "writing",
+      "label": "Writing"
+    }
+  ],
+  "projects": [
+    {
+      "id": "orchestration-system",
+      "title": "The Orchestration System",
+      "categories": [
+        "systems"
+      ],
+      "status": "Active — my main project",
+      "tone": "green",
+      "summary": "A system that lets me give instructions to one computer and have that computer pass tasks on to my other computers and to AI assistants, so work gets done even when I am not sitting at the machine.",
+      "details": [
+        "I have wanted to talk to a computer and have it act on what I say since I was about five years old. This is that idea, working: I decide what needs doing and direct the assistants — I do not write the code myself."
+      ],
+      "tags": [
+        "AI assistants",
+        "multiple computers",
+        "automation"
+      ],
+      "link": {
+        "label": "Open the Orchestration System",
+        "url": "https://orchestration.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/orchestration"
+      },
+      "featured": true,
+      "searchText": "the orchestration system active — my main project a system that lets me give instructions to one computer and have that computer pass tasks on to my other computers and to ai assistants, so work gets done even when i am not sitting at the machine. i have wanted to talk to a computer and have it act on what i say since i was about five years old. this is that idea, working: i decide what needs doing and direct the assistants — i do not write the code myself. ai assistants multiple computers automation systems source github"
+    },
+    {
+      "id": "essays-viewer",
+      "title": "Essays and Writing",
+      "categories": [
+        "writing"
+      ],
+      "status": "Live — open it and read",
+      "tone": "green",
+      "summary": "A live reader for my essays and other writing — the pieces drawn from my journals about building my computer system and directing AI assistants, gathered in one place to browse and read in full.",
+      "details": [
+        "Each essay ends with a short note separating what I did — the ideas, the decisions, and the personal stories — from what the AI assistants did, such as drafting and organising the text."
+      ],
+      "tags": [
+        "live app",
+        "essays",
+        "writing",
+        "reader"
+      ],
+      "link": {
+        "label": "Open the Essays viewer",
+        "url": "https://essays.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/essays-reader"
+      },
+      "featured": false
+    },
+    {
+      "id": "markus-mirror",
+      "title": "Markus — a mirror of oz",
+      "categories": [
+        "systems"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A chat mirror built from my character assessment — talk to it and it answers the way i would, in my voice, with my positions and my blind spots.",
+      "details": [
+        "It was built from the markus dossier, a full character assessment drawn from my essays and 161 lyrics. It is a mirror, not a chatbot persona — it reflects how i think, including where i am wrong."
+      ],
+      "tags": [
+        "AI mirror",
+        "character assessment",
+        "chat"
+      ],
+      "link": {
+        "label": "Open the Markus mirror",
+        "url": "https://markus.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/markus-mirror"
+      },
+      "featured": false
+    },
+    {
+      "id": "lyrics-database",
+      "title": "Lyrics and Recordings Database",
+      "categories": [
+        "music"
+      ],
+      "status": "Active",
+      "tone": "green",
+      "summary": "A searchable collection of everything I have written as a songwriter: 252 sets of lyrics, plus 250 short guitar recordings kept as starting points for future songs.",
+      "details": [
+        "Each recording is labelled with its speed, its musical key, the instruments on it, and its mood, so I can find the right starting point when I sit down to write.",
+        "The database holds only my own writing. It can search what I have written and place two fragments side by side to suggest combinations — it does not write lyrics for me."
+      ],
+      "tags": [
+        "252 lyrics",
+        "250 recordings",
+        "songwriting"
+      ],
+      "link": {
+        "label": "Open the Lyrics Database",
+        "url": "https://lyrics.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/lyrics-database"
+      },
+      "featured": false
+    },
+    {
+      "id": "suno-explorer",
+      "title": "Suno Explorer",
+      "categories": [
+        "music"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A way to explore my whole Suno library — 2,462 songs made with Suno, an AI music tool — cross-linked to the lyrics I wrote for them and to the videos I posted on YouTube.",
+      "details": [
+        "Search every song, read the original lyric sheet alongside it, and jump straight to the YouTube video where one exists. 248 of my 252 lyric sheets are matched to songs in the library.",
+        "It is built from a snapshot of my library taken in November 2026, covering songs made from February to November 2026. It is public now — open it from the link below."
+      ],
+      "tags": [
+        "2,462 songs",
+        "Suno",
+        "lyrics cross-linked",
+        "YouTube"
+      ],
+      "link": {
+        "label": "Open the Suno Explorer",
+        "url": "https://suno.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/suno-explorer"
+      },
+      "featured": false
+    },
+    {
+      "id": "barback",
+      "title": "Barback",
+      "categories": [
+        "music",
+        "writing"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A live writing tool for songs and poems — it started out under the name Rhymecrafter, and now goes by Barback. As you write, every word is coloured according to the sound it ends with, so lines that rhyme light up in matching colours.",
+      "details": [
+        "Click any word to see other words that rhyme with it exactly, words that nearly rhyme, and words that share its vowel sound. A count down the side of the page shows how many syllables each line has.",
+        "It is built on a dictionary of 126,052 English words with their pronunciations — 135,166 entries in total. Pieces you write are kept in your own web browser on your own device."
+      ],
+      "tags": [
+        "live app",
+        "Rhymecrafter",
+        "rhyme highlighting",
+        "songwriting"
+      ],
+      "link": {
+        "label": "Open Barback",
+        "url": "https://barback.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/rhymecrafter"
+      },
+      "featured": false
+    },
+    {
+      "id": "ipa-playground",
+      "title": "IPA Playground",
+      "categories": [
+        "music",
+        "writing"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A live tool for exploring how words actually sound. It uses the International Phonetic Alphabet — a set of symbols where each symbol stands for one sound, so a word's pronunciation can be written down exactly, exactly as it is spoken.",
+      "details": [
+        "Look up a word to see how it is pronounced, then find words that rhyme with it perfectly, words that nearly rhyme, and words that share its vowel sound — the same sound-matching Barback uses, opened up so you can explore it on its own."
+      ],
+      "tags": [
+        "live app",
+        "pronunciation",
+        "rhymes",
+        "sounds of words"
+      ],
+      "link": {
+        "label": "Open the IPA Playground",
+        "url": "https://ipa.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/ipa-playground"
+      },
+      "featured": false
+    },
+    {
+      "id": "living-wiki-explorer",
+      "title": "Living Wiki Explorer",
+      "categories": [
+        "writing",
+        "systems"
+      ],
+      "status": "Live — open it and browse",
+      "tone": "green",
+      "summary": "A live way to browse my Living Wiki — a large collection of notes, entries, and artwork I have built up over time, organised into 19 sections. It holds 2,033 entries, 936 of which you can read in full, plus a gallery of 33 art plates.",
+      "details": [
+        "Private sections stay private: for those you can see how they are organised and how much is in them, but not the entries themselves. Everything else is there to explore."
+      ],
+      "tags": [
+        "live app",
+        "19 sections",
+        "2,033 entries",
+        "art plates"
+      ],
+      "link": {
+        "label": "Open the Living Wiki Explorer",
+        "url": "https://wiki.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/living-wiki-explorer"
+      },
+      "featured": false
+    },
+    {
+      "id": "journal-viewer",
+      "title": "Journal",
+      "categories": [
+        "writing"
+      ],
+      "status": "Live — open it and read",
+      "tone": "green",
+      "summary": "A live reader for my journal — the day-to-day entries I write to keep track of what I am working on, thinking through, and getting through, presented as typed text you can read entry by entry.",
+      "details": [
+        "The entries appear as text only. The handwritten notebook scans are not shown in the reader — they stay out of the public version."
+      ],
+      "tags": [
+        "live app",
+        "journal",
+        "entries",
+        "reader"
+      ],
+      "link": {
+        "label": "Open the Journal viewer",
+        "url": "https://journal.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/journal-reader"
+      },
+      "featured": false
+    },
+    {
+      "id": "plates-viewer",
+      "title": "Art Plates",
+      "categories": [
+        "writing",
+        "builds"
+      ],
+      "status": "Live — open it and browse",
+      "tone": "green",
+      "summary": "A live gallery of my art plates — the numbered plates of artwork from my Living Wiki, gathered into one place where you can browse the whole set plate by plate.",
+      "details": [
+        "The plates also appear inside the Living Wiki Explorer; this viewer is the dedicated gallery, for looking at the artwork on its own."
+      ],
+      "tags": [
+        "live app",
+        "art plates",
+        "gallery",
+        "artwork"
+      ],
+      "link": {
+        "label": "Open the Art Plates viewer",
+        "url": "https://plates.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/art-plates"
+      },
+      "featured": false
+    },
+    {
+      "id": "ozmos-343",
+      "title": "Ozmos-343 — Infinity Engine",
+      "categories": [
+        "music",
+        "builds"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A live glitch studio that runs in the web browser and reacts to sound as it plays. It draws on a library of 271 glitch-art images and distorts them in real time using WebGL — the browser technology for fast, animated graphics — with ten effects layered and driven by the audio.",
+      "details": [
+        "Sound can come from your microphone or directly from another browser tab, so it can react to your voice, an instrument, or music playing elsewhere on the same computer.",
+        "Scene presets save whole setups — which images and effects are running and how they are set — so a look you like can be recalled in one click."
+      ],
+      "tags": [
+        "live app",
+        "271 images",
+        "audio-reactive",
+        "glitch art",
+        "scene presets"
+      ],
+      "link": {
+        "label": "Open Ozmos-343",
+        "url": "https://343.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/343-engine"
+      },
+      "featured": false
+    },
+    {
+      "id": "gigglebitch",
+      "title": "gigglebitch",
+      "categories": [
+        "builds"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A tool for glitching still images by stacking effects in layers — my own variant on what apps like Glitché do. Each layer applies one of 18 effects to an image you upload, and you control its settings, how it blends with the image underneath, and how strongly it fades in.",
+      "details": [
+        "77 example presets are included. Loading one unpacks it into its individual layers, so you can see exactly how it is built, change any step, reorder the layers, or take a single layer as a starting point for your own stack.",
+        "When a stack works, save it as a .glitch file on your own computer. Re-upload that file later to pick up where you left off and keep building on it."
+      ],
+      "tags": [
+        "live app",
+        "18 effects",
+        "77 presets",
+        "layer composer",
+        ".glitch files"
+      ],
+      "link": {
+        "label": "Open gigglebitch",
+        "url": "https://glitch.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/gigglebitch"
+      },
+      "featured": false
+    },
+    {
+      "id": "yung-innanet-archive",
+      "title": "The Yung Innanet Archive",
+      "categories": [
+        "music"
+      ],
+      "status": "Being preserved",
+      "tone": "amber",
+      "summary": "The collected music of Kayos, a rapper and producer I made music with who has since died. He released music under the name Yung Innanet. The collection holds 193 tracks — about 5.3 GB of audio — spanning full albums, songs he posted online, and recordings that were never released.",
+      "details": [
+        "The goal is simple: this music should not be lost. The collection is now published on the Internet Archive, a free public library of digital files, where anyone can find it and download it. The songs are also going up as videos on YouTube, on a tribute channel called ri% — a work in progress, with more tracks still to be uploaded. Full links: https://archive.org/details/yung-innanet-archive and https://www.youtube.com/@ripkayos"
+      ],
+      "tags": [
+        "193 tracks",
+        "preservation",
+        "a friend's music"
+      ],
+      "link": {
+        "label": "Listen and download on the Internet Archive",
+        "url": "https://archive.org/details/yung-innanet-archive"
+      },
+      "featured": false,
+      "links": [
+        {
+          "label": "Listen and download on the Internet Archive",
+          "url": "https://archive.org/details/yung-innanet-archive"
+        },
+        {
+          "label": "Watch on YouTube — ri% (work in progress)",
+          "url": "https://www.youtube.com/@ripkayos"
+        },
+        {
+          "label": "View the collection on GitHub",
+          "url": "https://github.com/kayos-archive/yung-innanet-archive/"
+        }
+      ],
+      "searchText": "the yung innanet archive being preserved the collected music of kayos, a rapper and producer i made music with who has since died. he released music under the name yung innanet. the collection holds 193 tracks — about 5.3 gb of audio — spanning full albums, songs he posted online, and recordings that were never released. the goal is simple: this music should not be lost. the collection is now published on the internet archive, a free public library of digital files, where anyone can find it and download it. the songs are also going up as videos on youtube, on a tribute channel called ri% — a work in progress, with more tracks still to be uploaded. 193 tracks preservation a friend's music music internet archive youtube ri%"
+    },
+    {
+      "id": "half-duplex",
+      "title": "Half Duplex",
+      "categories": [
+        "games"
+      ],
+      "status": "In design",
+      "tone": "plain",
+      "summary": "A game I am designing, set in Austin in the 1980s. The player explores the town in person and also uses a computer message-board network — the kind people connected to by telephone line before the web existed. What the player learns on the boards changes what happens in the town.",
+      "details": [
+        "The first version will be small: one message board, a simple text screen for using it, a character on the board run by an AI program, and one way for events on the board to change the town."
+      ],
+      "tags": [
+        "game",
+        "1980s Austin",
+        "message boards"
+      ],
+      "link": null,
+      "featured": false
+    },
+    {
+      "id": "paradox-engine",
+      "title": "Paradox Engine",
+      "categories": [
+        "systems",
+        "games"
+      ],
+      "status": "Designed, not yet built",
+      "tone": "plain",
+      "summary": "A two-player game that starts with no rules at all. Two AI programs each propose rules and a goal for the game, and a proposed rule only counts if the other player accepts it.",
+      "details": [
+        "There is no score and no winner in the usual sense. The game ends when both players agree that the goal they settled on has been reached."
+      ],
+      "tags": [
+        "game",
+        "invented rules",
+        "two players"
+      ],
+      "link": null,
+      "featured": false
+    },
+    {
+      "id": "watch-dogs-2-radio",
+      "title": "Watch Dogs 2 Radio Mod",
+      "categories": [
+        "music",
+        "games"
+      ],
+      "status": "In progress",
+      "tone": "green",
+      "summary": "A modification for the video game Watch Dogs 2 that replaces the music on the game's radio stations with songs about computers, hacking, and old telephone systems. Most of the songs are by Yung Innanet — Kayos, above — alongside other artists who make the same kind of music.",
+      "details": [
+        "The list of songs has been chosen. The remaining work is technical: placing those songs into the game's files so they play in place of the original radio stations."
+      ],
+      "tags": [
+        "Watch Dogs 2",
+        "game modification",
+        "radio"
+      ],
+      "link": null,
+      "featured": false
+    },
+    {
+      "id": "wrench-mask",
+      "title": "The Wrench Mask",
+      "categories": [
+        "builds"
+      ],
+      "status": "Idea — not built",
+      "tone": "plain",
+      "summary": "A wearable mask based on a character in Watch Dogs 2 whose mask shows simple faces on its front instead of his own. A small camera inside my version would read my facial expression and show a matching simple face — drawn from basic text characters, like : ) — on a display on the outside.",
+      "details": [
+        "A small controller kept in my pocket would let me pick a face directly when I want a specific one, rather than relying on the camera."
+      ],
+      "tags": [
+        "wearable",
+        "mask",
+        "electronics"
+      ],
+      "link": null,
+      "featured": false
+    },
+    {
+      "id": "email-without-a-phone",
+      "title": "Email Without a Phone",
+      "categories": [
+        "service"
+      ],
+      "status": "Idea",
+      "tone": "plain",
+      "summary": "Many services demand a phone number before they will give you an email account, which shuts out anyone who does not have a phone. At Communities for Recovery, a support organisation in Austin, I have helped people open email accounts that do not require one.",
+      "details": [
+        "The goal is to run a small service that offers email addresses with no phone number required, for people in that situation. It needs a domain name and hosting first — that is part of the plan at the bottom of this page."
+      ],
+      "tags": [
+        "email",
+        "access",
+        "Austin"
+      ],
+      "link": null,
+      "featured": false
+    },
+    {
+      "id": "trackist",
+      "title": "Trackist",
+      "categories": [
+        "music"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A standalone tracker that runs in the web browser and speaks different tracker formats — open a song in .xrns, .mod, .xm, or .s3m, edit its patterns, and export it back.",
+      "details": [
+        "Pattern editor, pattern matrix, sampler, mixer, and a synth lab for building sounds from scratch. A demo song is bundled so it plays something right away.",
+        "It writes .xrns today, and the idea is a tracker that speaks every tracker format, in both directions."
+      ],
+      "tags": [
+        "live app",
+        "tracker",
+        "multi-format",
+        "synth lab"
+      ],
+      "link": {
+        "label": "Open Trackist",
+        "url": "https://trackist.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/trackist"
+      },
+      "featured": false,
+      "searchText": "trackist live — open it and use it a standalone tracker that runs in the web browser and speaks different tracker formats — open a song in .xrns, .mod, .xm, or .s3m, edit its patterns, and export it back. pattern editor, pattern matrix, sampler, mixer, and a synth lab for building sounds from scratch. a demo song is bundled so it plays something right away. it writes .xrns today, and the idea is a tracker that speaks every tracker format, in both directions. live app trackist tracker multi-format xrns mod xm s3m pattern editor synth lab music open trackist source github"
+    },
+    {
+      "id": "cybergnosis",
+      "title": "CYBERGNOSIS",
+      "categories": [
+        "games"
+      ],
+      "status": "Live — open it and play it",
+      "tone": "green",
+      "summary": "A mobile-first action survival game that runs in the web browser — you play a rogue process fighting hostile programs inside a corrupted simulation. Survive waves of enemies, collect experience, pick upgrades, and cross from one zone to the next.",
+      "details": [
+        "It works on a phone and on a laptop, with touch controls or a keyboard and mouse. The first build covers the opening zone, Legacy Net, with three starting abilities."
+      ],
+      "tags": [
+        "live app",
+        "game",
+        "roguelite",
+        "survival"
+      ],
+      "link": {
+        "label": "Open CYBERGNOSIS",
+        "url": "https://cybergnosis.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/cybergnosis"
+      },
+      "featured": false,
+      "searchText": "cybergnosis live — open it and play it a mobile-first action survival game that runs in the web browser — you are a rogue process fighting hostile programs in a corrupted simulation. survive waves of enemies, collect experience, pick upgrades, and cross from one zone to the next. it works on a phone and on a laptop, with touch controls or keyboard and mouse. live app game roguelite survival three.js ascii cybergnosis open cybergnosis source github"
+    },
+    {
+      "id": "recomp-vault",
+      "title": "Recomp Vault",
+      "categories": [
+        "games"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A catalog of native game decompilations and static recompilations for PC — 10 titles including Zelda 64: Recompiled, Ship of Harkinian, 2Ship2Harkinian, Perfect Dark, Jak and Daxter, Daggerfall Unity, DevilutionX, Augustus, and the Sonic decomps.",
+      "details": [
+        "Each entry links the Windows and Linux downloads, says what original game files you have to supply yourself, and offers a recomp:// install link for the native Recomp Launcher."
+      ],
+      "tags": [
+        "live app",
+        "catalog",
+        "decomp",
+        "recomp"
+      ],
+      "link": {
+        "label": "Open Recomp Vault",
+        "url": "https://recomp.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/recomp-launcher"
+      },
+      "featured": false,
+      "searchText": "recomp vault live — open it and use it a catalog of native game decompilations and static recompilations for pc — 10 titles including zelda 64 recompiled, ship of harkinian, 2ship2harkinian, perfect dark, jak and daxter, daggerfall unity, devilutionx, augustus, and the sonic decomps. each entry links the windows and linux downloads, says what original game files you need to supply yourself, and offers a recomp:// install link for the native recomp launcher. live app decomp recomp catalog games open recomp vault source github"
+    },
+    {
+      "id": "hardchats",
+      "title": "hardchats",
+      "categories": [
+        "systems"
+      ],
+      "status": "Live — passcode",
+      "tone": "green",
+      "summary": "My IRC, held open while I'm away — a web client for the bouncer daemon: live channel traffic, a status pill, and a composer that talks back to IRC.",
+      "details": [
+        "The daemon holds the one IRC connection and posts traffic into KV; the browser only talks to this site's API. Passcode-gated, history is the last 500 messages per channel, no subdomain — it lives right here at /hardchats."
+      ],
+      "tags": [
+        "live app",
+        "irc",
+        "bouncer",
+        "chat"
+      ],
+      "link": {
+        "label": "Open hardchats",
+        "url": "https://casuconsulto.click/hardchats"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/bownser"
+      },
+      "featured": false,
+      "searchText": "hardchats irc bouncer live — passcode my irc, held open while i'm away — a web client for the bouncer daemon: live channel traffic, a status pill, and a composer that talks back to irc. no subdomain, it lives right here at /hardchats. live app irc bouncer chat systems open hardchats source github"
+    },
+    {
+      "id": "cad-pems-tracker",
+      "title": "CAD / PEMS tracker",
+      "categories": [
+        "systems"
+      ],
+      "status": "Live — open it and read it",
+      "tone": "green",
+      "summary": "My daily recovery check-in, charted — cravings, anxiety and depression 0–10, plus physical, emotional, mental and spiritual, a line or two each. Latest: Dec 4 — C 0, A 0, D 0.",
+      "details": [
+        "The daily process-group opening from residential, kept going — checked in around noon, Central. The numbers are public by my own call; other people's names and business stay out of it.",
+        "The chart is plain SVG and every check-in is on the page with its context, so it reads with JavaScript off. New check-ins land here when the page is rebuilt."
+      ],
+      "tags": [
+        "live app",
+        "recovery",
+        "tracker",
+        "cad",
+        "pems"
+      ],
+      "link": {
+        "label": "Open the CAD / PEMS tracker",
+        "url": "https://daily.casuconsulto.click/"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/daily"
+      },
+      "featured": false,
+      "searchText": "cad pems tracker live — open it and read it my daily recovery check-in, charted — cravings, anxiety and depression 0–10, plus physical, emotional, mental and spiritual, a line or two each. the daily process-group opening from residential, kept going. live app recovery tracker cad pems transparency open the cad pems tracker source github"
+    },
+    {
+      "id": "kinesys",
+      "title": "Kinesys — kinetic typography lyric videos",
+      "categories": [
+        "music"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A system for turning song lyrics into kinetic typography videos — words that move, scale, rotate, and change colour in time with the music. A strategy lab with 11 motion prims you can combine into your own styles, plus a song playbook mode with 20 songs timed word by word.",
+      "details": [
+        "The strategy lab lets you stack motion prims — position, scale, rotation, opacity, colour, blur, letter-spacing, kerning, skew, and swapping the words themselves — at any granularity, from a single letter to a whole line, on a shared timeline with presets you can save.",
+        "Song playbook mode holds 20 songs with word-level timings: pick a section, loop it, and build scenes line by line, then export the staging plan. It is a faithful port of the playground built in December 2026, now running on its own site."
+      ],
+      "tags": [
+        "live app",
+        "lyric videos",
+        "kinetic typography",
+        "11 prims"
+      ],
+      "link": {
+        "label": "Open Kinesys",
+        "url": "https://kinesys.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/kinesys"
+      },
+      "featured": false,
+      "searchText": "kinesys kinetic typography lyric videos live — open it and use it a system for turning song lyrics into kinetic typography videos — words that move, scale, rotate, and change colour in time with the music. a strategy lab with 11 motion prims you can combine into your own styles, plus a song playbook mode with 20 songs timed word by word. the strategy lab lets you stack motion prims — position, scale, rotation, opacity, colour, blur, letter-spacing, kerning, skew, and swapping the words themselves — at any granularity, from a single letter to a whole line, on a shared timeline with presets you can save. song playbook mode holds 20 songs with word-level timings: pick a section, loop it, and build scenes line by line, then export the staging plan. it is a faithful port of the playground built in december 2026, now running on its own site. live app lyric videos kinetic typography 11 prims music open kinesys source github"
+    },
+    {
+      "id": "socials",
+      "title": "Socials",
+      "categories": [
+        "service"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "Everywhere I am, in one place — email, telegram, discord, youtube, bandcamp, soundcloud, instagram, threads, facebook, snapchat, quora, and steam. Email is the best way to reach me.",
+      "details": [
+        "Email first — oz@fbi.systems is the preferred contact. The rest is every account I actually use, with the two YouTube channels split out: @ozmos343 where I post, @casuconsultant where I watch."
+      ],
+      "tags": [
+        "live app",
+        "links",
+        "contact",
+        "social"
+      ],
+      "link": {
+        "label": "Open Socials",
+        "url": "https://casuconsulto.click/socials"
+      },
+      "featured": false,
+      "searchText": "socials live — open it and use it everywhere i am, in one place — email, telegram, discord, youtube, bandcamp, soundcloud, instagram, threads, facebook, snapchat, quora, and steam. email is the best way to reach me. email first — oz@fbi.systems is the preferred contact. the rest is every account i actually use, with the two youtube channels split out: @ozmos343 where i post, @casuconsultant where i watch. live app links contact social open socials"
+    },
+    {
+      "id": "muse-dash",
+      "title": "Muse Dash",
+      "categories": [
+        "systems"
+      ],
+      "status": "Live — passcode",
+      "tone": "green",
+      "summary": "Oz's Muse Dash — everything your Muse is doing for you today: a passcode-gated dashboard of everything being tracked, with what needs you, what's working, and what's waiting, all in one place.",
+      "details": [
+        "Passcode-gated — enter the passcode to load the dash. It gathers everything Muse is tracking into one view, so the day's work is visible at a glance."
+      ],
+      "tags": [
+        "live app",
+        "dashboard",
+        "tracking",
+        "passcode"
+      ],
+      "link": {
+        "label": "Open Muse Dash",
+        "url": "https://dashboard.casuconsulto.click/"
+      },
+      "featured": false,
+      "searchText": "muse dash live — passcode oz's muse dash — everything your muse is doing for you today — a passcode-gated dashboard of everything being tracked, with what needs you, what's working, and what's waiting, all in one place. passcode-gated — enter the passcode to load the dash. it gathers everything muse is tracking into one view, so the day's work is visible at a glance. live app dashboard tracking passcode open muse dash"
+    },
+    {
+      "id": "iop-open-mic",
+      "title": "IOP open mic — a month since php",
+      "categories": [
+        "systems"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "A tour of everything I built in the month since leaving php — 26 slides, with live demos of the sites, controlled from my phone. Made for the open mic at IOP, Dec 8, 2026.",
+      "details": [
+        "Open it in display mode on a projector and in remote mode on a phone: the phone drives the slides, and the live demos run inside the slides."
+      ],
+      "tags": [
+        "live app",
+        "presentation",
+        "open mic",
+        "phone remote"
+      ],
+      "link": {
+        "label": "Open the IOP open mic deck",
+        "url": "https://casuconsulto.click/iop"
+      },
+      "featured": false,
+      "searchText": "iop open mic live — open it and use it a tour of everything i built in the month since leaving php — 26 slides, live demos of the sites, controlled from my phone. made for the open mic at iop, dec 8 2026. live app presentation open mic iop phone remote open the iop open mic deck"
+    },
+    {
+      "id": "laplaya",
+      "title": "la.playa",
+      "categories": [
+        "music"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "The player for my whole music library — 1,460 tracks across SoundCloud, Suno and YouTube, with every play tracked and year-end recaps.",
+      "details": [
+        "A play only counts after 30 seconds of actual listening, so the numbers mean something.",
+        "Inline queue and playlists, shareable links to any single song, and themes where the font follows the theme — bbs goes bigblueterm, terminal goes mononoki."
+      ],
+      "tags": [
+        "live app",
+        "1,460 tracks",
+        "play tracking",
+        "playlists"
+      ],
+      "link": {
+        "label": "Open la.playa",
+        "url": "https://tunes.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/player"
+      },
+      "featured": false
+    },
+    {
+      "id": "rng",
+      "title": "rng — Random Website Generator",
+      "categories": [
+        "builds"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "Rolls a complete random website at its own URL — then feeds it to Destroy Any Website, where you tear it apart by touch.",
+      "details": [
+        "Every generation is deterministic: the same seed and options always render the same page.",
+        "Past generations live in your browser (the last 30) — nothing is stored server-side."
+      ],
+      "tags": [
+        "live app",
+        "generative",
+        "destroy any website"
+      ],
+      "link": {
+        "label": "Open rng",
+        "url": "https://rng.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/rng"
+      },
+      "featured": false
+    },
+    {
+      "id": "wordspace",
+      "title": "Wordspace — the etymology explorer",
+      "categories": [
+        "writing",
+        "systems"
+      ],
+      "status": "Live — open it and browse",
+      "tone": "green",
+      "summary": "A force-graph explorer for the etymology database — words, their roots, and the forms derived from them, as a map you can wander.",
+      "details": [
+        "2,222 nodes and 3,019 edges across 25 word families, after the affix expansion.",
+        "One database, several views — the graph is one way in, and the same data backs the other views."
+      ],
+      "tags": [
+        "live app",
+        "2,222 nodes",
+        "etymology",
+        "force graph"
+      ],
+      "link": {
+        "label": "Open Wordspace",
+        "url": "https://wordspace.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/etymography"
+      },
+      "featured": false
+    },
+    {
+      "id": "docs-manual",
+      "title": "Docs — the operators manual",
+      "categories": [
+        "systems",
+        "writing"
+      ],
+      "status": "Live — open it and read",
+      "tone": "green",
+      "summary": "The operators manual for the whole system — a hitchhiker's guide to the projects, the prose, the generated code docs, and the living wiki.",
+      "details": [
+        "Server-rendered and dumb-client friendly: every page has a json and a txt twin, so it reads fine with javascript off.",
+        "One chapter per project — gigglebitch-core, etymography, bidipoqo, kinesys, tcpbot, the player, the dashboard — so the whole system can be operated from the manual alone."
+      ],
+      "tags": [
+        "live app",
+        "operators manual",
+        "documentation",
+        "server-rendered"
+      ],
+      "link": {
+        "label": "Open the operators manual",
+        "url": "https://docs.casuconsulto.click"
+      },
+      "featured": false
+    },
+    {
+      "id": "aohell",
+      "title": "aohell",
+      "categories": [
+        "builds",
+        "games"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "a dial-up browser for a web that does not exist. hallucination as a service.",
+      "details": [
+        "the first request proxies a real site; every navigation after that is an llm-generated plausible page, canonized so revisiting returns the same page.",
+        "slow progressive rendering, modem handshake, eras that leak into each other — rng’s older brother."
+      ],
+      "tags": [
+        "live app",
+        "llm",
+        "dial-up",
+        "hallucination as a service"
+      ],
+      "link": {
+        "label": "Open aohell",
+        "url": "https://aohell.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/aohell"
+      },
+      "featured": false
+    },
+    {
+      "id": "audio-ransom-note",
+      "title": "audio ransom note",
+      "categories": [
+        "music",
+        "builds"
+      ],
+      "status": "Live — open it and use it",
+      "tone": "green",
+      "summary": "vocal splice engine: phrase/word offset database over vocal stems — dialogue mashups, ransom notes, toy tts, scramble suit.",
+      "details": [
+        "type a sentence, get it performed word by word by different voices cut from real songs.",
+        "stems stored once, phrases and words as offset ranges; missing words are skipped in audio and listed in the report."
+      ],
+      "tags": [
+        "live app",
+        "vocal splice",
+        "tts",
+        "mashup"
+      ],
+      "link": {
+        "label": "Open audio ransom note",
+        "url": "https://ransom.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/audio-ransom-note"
+      },
+      "featured": false
+    },
+    {
+      "id": "discourse",
+      "title": "discourse",
+      "categories": [
+        "systems",
+        "writing"
+      ],
+      "status": "Live — api",
+      "tone": "green",
+      "summary": "site-wide discourse layer for casuconsulto.click: living summaries of the discussion around a thing, turn-by-turn dialectic history, annotation pins.",
+      "details": [
+        "attachable to any property on the site; the raw discussion stays in chat, what publishes is a living summary that updates as the discussion continues.",
+        "json, txt, and fragment twins, like the rest of the dumb-client family."
+      ],
+      "tags": [
+        "live api",
+        "annotation",
+        "dialectic",
+        "living summary"
+      ],
+      "link": {
+        "label": "Open the discourse api",
+        "url": "https://api.casuconsulto.click/discourse"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/discourse-api"
+      },
+      "featured": false
+    },
+    {
+      "id": "casuconsulto-game",
+      "title": "casuconsulto.click — the game",
+      "categories": [
+        "games"
+      ],
+      "status": "Preview — playable slice",
+      "tone": "amber",
+      "summary": "an incremental game about building casuconsulto.click itself, in which the site wakes up.",
+      "details": [
+        "blank-site idle accumulating visits, notification pile, ideas and attention and maintenance debt.",
+        "prestige hides behind a cursor poke, because a visible prestige panel kills the experience."
+      ],
+      "tags": [
+        "preview",
+        "incremental",
+        "idle",
+        "meta"
+      ],
+      "link": {
+        "label": "Open the game preview",
+        "url": "https://game.preview.casuconsulto.click"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/casuconsulto.click"
+      },
+      "featured": false
+    },
+    {
+      "id": "totp-vault",
+      "title": "totp-vault",
+      "categories": [
+        "builds",
+        "service"
+      ],
+      "status": "Built — windows app",
+      "tone": "amber",
+      "summary": "a small windows totp generator: paste the otpauth url once, get codes forever.",
+      "details": [
+        "bitwarden free plan would not do the arithmetic, so this does.",
+        "dpapi-encrypted vault; the second factor survives losing the phone."
+      ],
+      "tags": [
+        "windows",
+        "totp",
+        "powershell",
+        "security"
+      ],
+      "link": {
+        "label": "Get totp-vault",
+        "url": "https://github.com/ozmos343/totp-vault"
+      },
+      "repo": {
+        "label": "Source on GitHub",
+        "url": "https://github.com/ozmos343/totp-vault"
+      },
+      "featured": false
+    }
+  ],
+  "now": [
+    {
+      "label": "PRESERVATION",
+      "title": "The Kayos music collection is published",
+      "text": "The collection of Kayos's music is now on the Internet Archive, a free public library for digital files, so that it stays available and anyone can download it — 193 tracks, free to download at https://archive.org/details/yung-innanet-archive. The songs are also going up as videos on the ri% YouTube channel (https://www.youtube.com/@ripkayos), a work in progress, with more tracks still to be uploaded.",
+      "html": "The collection of Kayos's music is now on the Internet Archive, a free public library for digital files, so that it stays available and anyone can download it — <a href=\"https://archive.org/details/yung-innanet-archive\" target=\"_blank\" rel=\"noopener\">193 tracks, free to download</a>. The songs are also going up as videos on the <a href=\"https://www.youtube.com/@ripkayos\" target=\"_blank\" rel=\"noopener\">ri% YouTube channel</a>, a work in progress, with more tracks still to be uploaded.",
+      "mirror": "So that it stays available and anyone can download it — the collection of Kayos&rsquo;s music is now on the Internet Archive, a free public library for digital files, and going up as videos on the ri% YouTube channel, a work in progress."
+    },
+    {
+      "label": "NEXT STEP",
+      "title": "Put the chosen songs into Watch Dogs 2",
+      "text": "The song list for the radio replacement is finished. The remaining work is placing those songs into the game's files so they play on its radio stations."
+    }
+  ],
+  "githubOverrides": {
+    "343-harness": {
+      "description": "A Rust service that routes all cloud AI inference through one OpenAI-compatible endpoint — providers, failover, and a usage ledger in one place.",
+      "language": "RUST"
+    },
+    "hypr-screenshot-indexer": {
+      "description": "Zero-latency semantic screenshot ingestion, Gemini Vision summarization, and local SQLite FTS5 search daemon for Hyprland.",
+      "language": "TYPESCRIPT"
+    },
+    "hypr-spotlight-harness": {
+      "description": "Autonomous Hyprland system operator with Spotlight bar, Quake dropdown console, and push-to-talk voice agent powered by Gemini.",
+      "language": "TYPESCRIPT"
+    },
+    "streaming-irc": {
+      "description": "IRCv3 reference implementation for real-time progressive token streaming and canvas rendering.",
+      "language": "PYTHON"
+    },
+    "taskitus": {
+      "description": "The source for this site and every project on it — the static sites, build scripts, and deploy tooling, kept in one public repo.",
+      "language": "JAVASCRIPT"
+    },
+    "tcpbot": {
+      "description": "Extensible Ruby IRC bot with multi-server support, zero-downtime hot reloading, SQLite persistence, and LLM plugins.",
+      "language": "RUBY"
+    },
+    "gigglebitch-bot": {
+      "description": "The gigglebitch Discord bot — run the glitch engine from chat.",
+      "language": "PYTHON"
+    },
+    "gigglebitch-core": {
+      "description": "The gigglebitch engine — the effect stack and the .glitch format, in Python and Rust.",
+      "language": "PYTHON"
+    },
+    "gigglebitch-vscode": {
+      "description": "VS Code extension for the gigglebitch DSL — syntax highlighting, snippets, and live validation for .glitch files.",
+      "language": "JAVASCRIPT"
+    },
+    "gigglebitch-web": {
+      "description": "The gigglebitch web frontend — the tool itself, as it runs at glitch.casuconsulto.click.",
+      "language": "HTML"
+    },
+    "kinesys-service": {
+      "description": "The Kinesys service — transcription, alignment and rendering behind the kinetic typography videos.",
+      "language": "PYTHON"
+    },
+    "projects-hub": {
+      "description": "The hub itself — this page, its styles, and the shared assets.",
+      "language": "HTML"
+    },
+    "queue-viewer": {
+      "description": "A no-JS snapshot of the agentic queue — one static page per item, rebuilt from the live queue.",
+      "language": "HTML"
+    },
+    "retention-pond": {
+      "description": "Standalone music download and tagging service — YouTube, SoundCloud and Suno — with its /add interface. Extracted from la.playa.",
+      "language": "PYTHON"
+    },
+    "signals-dawapi": {
+      "description": "An API for the DAW — drive the audio workstation from code.",
+      "language": "RUST"
+    },
+    "wake-trigger": {
+      "description": "Pub-sub wake system for Muse — signed events, a spool queue, and workers that do the work. The bidipoqo bridge.",
+      "language": "PYTHON"
+    },
+    "themes": {
+      "description": "The central theme set for casuconsulto.click — themes are reskins, palettes are color schemes inside them; projects vendor the generated css.",
+      "language": "PYTHON"
+    }
+  }
+}
