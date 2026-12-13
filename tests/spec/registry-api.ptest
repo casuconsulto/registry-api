@@ -1,0 +1,108 @@
+subject: registry api, slice 1 contract
+author: tacitus (dec 13, 2026, oz: "let's make a registry service")
+source: SPEC.md feature list; design settled dec 11 in
+  projects-hub/PROGRAMMATIC.md
+
+case: seed lands on first boot, exactly once [contract]
+given an empty database and the seed file (36 projects)
+when the service boots
+expect 36 visible projects, 6 categories, 17 github overrides
+when the service boots again after a record was changed by hand
+expect the changed record survives (reseeding never clobbers writes)
+
+case: manifest links its twins [contract]
+given the service is up
+when a browser requests GET /registry
+expect html naming the service with alternate links to the json twin
+when a dumb client requests GET /registry?format=json
+expect the manifest as json with endpoint urls
+
+case: projects list carries computed counts [contract]
+when a visitor requests GET /registry/projects.json
+expect every visible project and a count equal to their number
+expect per-category counts computed from the records, not stored
+when a visitor requests GET /registry/projects.txt
+expect the same projects as plain text
+
+case: one project, honest 404 [contract]
+when a visitor requests GET /registry/projects/<known-id>.json
+expect that record
+when a visitor requests GET /registry/projects/nope.json
+expect 404 with an error and a manifest link, no fake record
+
+case: hub bundle is seed-shaped [contract]
+when the hub renderer requests GET /registry/hub.json
+expect {updated, stats, categories, projects, now,
+  githubOverrides, githubRows} in one payload
+expect updated formatted like the seed ("Dec 13, 2026")
+expect githubRows computed and sorted newest push first
+
+case: github rows are computed, overrides touch copy only [contract]
+given public repos including a card-linked repo, the exclusions
+  ozmos-343 and ozmos343, and an overridden repo
+when a visitor requests GET /registry/github.json
+expect card-linked and excluded repos absent
+expect rows sorted by pushed_at descending
+expect the override's description and language applied, order unmoved
+
+case: github down is stale rows, not a dead registry [contract]
+given a last-good github snapshot in the cache and github failing
+when a visitor requests GET /registry/github.json
+expect 200 with the last-good rows and stale stated in the payload
+given no snapshot at all and github failing
+expect 200 with empty rows and the error stated, projects unaffected
+
+case: hub-cards fragment is escaped and cacheable [contract]
+when a property requests GET /registry/fragments/hub-cards.html
+expect one card per visible project, featured included
+expect record text html-escaped (no raw markup from a summary)
+expect cache-control with s-maxage and stale-while-revalidate
+when it requests GET /registry/v1/fragments/hub-cards.html
+expect the same fragment (versioned alias)
+
+case: writes need the token [contract]
+when an anonymous client PUTs /registry/projects/x
+expect 401 and nothing recorded
+when an anonymous client DELETEs /registry/projects/x
+expect 401
+
+case: upsert validates the governed fields [contract]
+given the write token
+when PUTting a record missing summary
+expect 400 naming the problem
+when PUTting a record with an unknown category
+expect 400
+when PUTting a record with a javascript: url
+expect 400
+when PUTting a valid record
+expect it readable at /registry/projects/<id>.json immediately
+
+case: delete soft-hides, re-put unhides [contract]
+given the write token and a visible record
+when DELETE /registry/projects/<id>
+expect it absent from projects.json and 404 by id
+when PUTting the record again
+expect it visible again
+
+case: github overrides refuse anything but copy [contract]
+given the write token
+when PUTting /registry/github-overrides/<repo> with a sort weight
+expect 400 (order is last activity, never an override)
+when PUTting description and language only
+expect the next github.json to carry them
+
+case: public reads are pullable from anywhere [contract]
+when any origin requests a public read
+expect access-control-allow-origin: *
+when a write succeeds
+expect no cors header on the write response
+
+case: categories and now are served [contract]
+when a visitor requests GET /registry/categories.json
+expect the 6 seeded categories
+when a visitor requests GET /registry/now.json
+expect the seeded now rows
+
+pending: periodic export back to git
+pending: per-project write tokens and self-published fragments
+pending: stats/now/categories write endpoints
