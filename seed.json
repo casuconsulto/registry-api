@@ -1091,8 +1091,8 @@
       "description": "Extensible Ruby IRC bot with multi-server support, zero-downtime hot reloading, SQLite persistence, and LLM plugins.",
       "language": "RUBY"
     },
-    "gigglebitch-bot": {
-      "description": "The gigglebitch Discord bot — run the glitch engine from chat.",
+    "casu-clown": {
+      "description": "mu the clown — casuconsulto.click discord bot, chat interface for the fun things.",
       "language": "PYTHON"
     },
     "gigglebitch-core": {
