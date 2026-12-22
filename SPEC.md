@@ -30,10 +30,11 @@ git commit, no deploy, no count bump: counts are computed.
   registry/database/api and rendered on demand, presenting as static
   endpoints where the no-js rule applies.
 - **github section is computed, never stored** (dec 11, order
-  refined dec 13): public ozmos343 repos minus repos linked from
-  cards minus exclusions (`ozmos-343` superseded, `ozmos343` profile
-  readme), newest push first. overrides carry description/language
-  only — never order.
+  refined dec 13): public casuconsulto repos minus repos linked from
+  cards minus exclusions (`ozmos-343` superseded, `.github` org profile
+  repo), newest push first. card links under the pre-transfer
+  `ozmos343` owner still subtract (github redirects them). overrides
+  carry description/language only — never order.
 - **build it now** (dec 13): "let's make a registry service."
 - preview-first, prod as a deliberate act; deployments only through
   the deployment driver, success = driver token observed live

@@ -10,7 +10,7 @@ adding a project = adding a record. counts are computed, never
 stored, because hand-bumped counts are how we got here.
 
 the github section is computed at request time (cached): public
-ozmos343 repos minus repos linked from cards minus exclusions,
+casuconsulto repos minus repos linked from cards minus exclusions,
 newest push first, description/language overrides applied. github
 down means stale rows with the staleness stated, never a dead
 registry — the records are the product, the computed section just
@@ -58,10 +58,14 @@ BASE = os.environ.get("REGISTRY_BASE", "/registry")
 CENTRAL = ZoneInfo("America/Chicago")
 VERSION = "1.0"
 MAX_BODY_BYTES = 256 * 1024
-GITHUB_USER = "ozmos343"
-# repos deliberately kept off the hub: superseded + profile readme.
-# mirror of GITHUB_EXCLUSIONS in projects-hub/api/_hub-render.js.
-GITHUB_EXCLUSIONS = ("ozmos-343", "ozmos343")
+GITHUB_USER = "casuconsulto"  # the org; /users/<org>/repos serves it
+# repos deliberately kept off the hub: superseded + org profile repo.
+GITHUB_EXCLUSIONS = ("ozmos-343", ".github")
+# card records may still link pre-transfer ozmos343 urls (github
+# redirects them to the org); both owners name the same repos, so
+# card-linked subtraction and source detection accept either.
+CARD_REPO_RE = re.compile(
+    r"github\.com/(?:casuconsulto|ozmos343)/([^/?#]+)")
 TONES = ("green", "amber", "plain")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 REPO_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
@@ -204,8 +208,7 @@ def compute_github_rows(projects, overrides, repos):
     card_repos = set()
     for rec in projects:
         for link in card_links(rec):
-            m = re.search(r"github\.com/ozmos343/([^/?#]+)",
-                          link.get("url") or "")
+            m = CARD_REPO_RE.search(link.get("url") or "")
             if m:
                 card_repos.add(m.group(1))
     rows = [r for r in repos
@@ -470,8 +473,7 @@ def _search_text(categories, rec):
     parts += _cat_labels(categories, rec)
     if links:
         parts.append(links[0].get("label"))
-    if any(re.search(r"github\.com/ozmos343/", l.get("url") or "")
-           for l in links):
+    if any(CARD_REPO_RE.search(l.get("url") or "") for l in links):
         parts.append("source github")
     return " ".join(p for p in parts if p).lower()
 

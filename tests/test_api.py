@@ -26,22 +26,22 @@ TOKEN = "test-token-not-a-secret"
 
 FAKE_REPOS = [
     {"name": "player", "description": "card-linked, must vanish",
-     "language": "JavaScript", "url": "https://github.com/ozmos343/player",
+     "language": "JavaScript", "url": "https://github.com/casuconsulto/player",
      "pushedAt": "2026-12-13T00:00:00Z", "visibility": "PUBLIC"},
     {"name": "ozmos-343", "description": "excluded",
-     "language": "Python", "url": "https://github.com/ozmos343/ozmos-343",
+     "language": "Python", "url": "https://github.com/casuconsulto/ozmos-343",
      "pushedAt": "2026-12-13T00:00:00Z", "visibility": "PUBLIC"},
-    {"name": "ozmos343", "description": "profile readme, excluded",
-     "language": None, "url": "https://github.com/ozmos343/ozmos343",
+    {"name": ".github", "description": "org profile repo, excluded",
+     "language": None, "url": "https://github.com/casuconsulto/.github",
      "pushedAt": "2026-12-13T00:00:00Z", "visibility": "PUBLIC"},
     {"name": "older-repo", "description": "api description",
-     "language": "Python", "url": "https://github.com/ozmos343/older-repo",
+     "language": "Python", "url": "https://github.com/casuconsulto/older-repo",
      "pushedAt": "2026-01-01T00:00:00Z", "visibility": "PUBLIC"},
     {"name": "343-harness", "description": "api description, overridden",
-     "language": "Go", "url": "https://github.com/ozmos343/343-harness",
+     "language": "Go", "url": "https://github.com/casuconsulto/343-harness",
      "pushedAt": "2026-06-01T00:00:00Z", "visibility": "PUBLIC"},
     {"name": "secret-repo", "description": "private, must vanish",
-     "language": "Python", "url": "https://github.com/ozmos343/secret-repo",
+     "language": "Python", "url": "https://github.com/casuconsulto/secret-repo",
      "pushedAt": "2026-12-13T00:00:00Z", "visibility": "PRIVATE"},
 ]
 
@@ -170,9 +170,10 @@ class ApiTest(unittest.TestCase):
     def test_github_rows_computed_overrides_copy_only(self):
         code, _h, data = self.jreq("GET", "/registry/github.json")
         names = [r["name"] for r in data["rows"]]
-        self.assertNotIn("player", names)       # card-linked
+        self.assertNotIn("player", names)       # card-linked (seed card still links the
+        # pre-transfer ozmos343 url; subtraction accepts either owner)
         self.assertNotIn("ozmos-343", names)    # exclusion
-        self.assertNotIn("ozmos343", names)     # exclusion
+        self.assertNotIn(".github", names)      # exclusion
         self.assertNotIn("secret-repo", names)  # private
         self.assertEqual(names, ["343-harness", "older-repo"])
         harness = data["rows"][0]

@@ -39,7 +39,7 @@ expect githubRows computed and sorted newest push first
 
 case: github rows are computed, overrides touch copy only [contract]
 given public repos including a card-linked repo, the exclusions
-  ozmos-343 and ozmos343, and an overridden repo
+  ozmos-343 and .github, and an overridden repo
 when a visitor requests GET /registry/github.json
 expect card-linked and excluded repos absent
 expect rows sorted by pushed_at descending

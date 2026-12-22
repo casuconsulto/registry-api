@@ -47,7 +47,7 @@ are meant to be made server-side:
 ## the github section is computed
 
 the registry also lists public GitHub repos (currently the
-`ozmos343` account, named in `app.py`) that are not already linked
+`casuconsulto` org, named in `app.py`) that are not already linked
 from a project record, newest push first. this list is computed at
 request time and cached for 15 minutes in sqlite; if GitHub is
 unreachable, the last good list is served with `stale: true` in the
